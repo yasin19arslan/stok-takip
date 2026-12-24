@@ -4,3 +4,6 @@
 # Editör
 .vscode/
 .idea/
+
+# Patronun fiyat dosyası (gerçek fiyatlar herkese açık depoya gitmesin)
+fiyat-takip*.xlsx
